@@ -41,4 +41,4 @@ Test set: 308 records.
 3. Open `notebooks/diabetes_ensemble.ipynb` and run all cells.
 
 ## Scope
-This repository contains the modelling notebook (exploration, training and evaluation) and the paper. The paper also describes a FastAPI + Dask serving layer for real-time and batch inference; that code is not included here.
+This repository contains the modelling notebook (exploration, training and evaluation) and the paper. The team also built a FastAPI service (with Swagger UI) and Dask batch processing for real-time and batch inference, as described in the paper; that serving code is not included in this repository.
